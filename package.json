@@ -1,0 +1,13 @@
+{
+  "name": "emptynpm",
+  "version": "1.0.0",
+  "description": "An empty NPM package",
+  "license": "ISC",
+  "repository": "https://github.com/rotemreiss/emptynpm",
+  "author": "rotemreiss",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
